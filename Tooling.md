@@ -10,4 +10,4 @@ Below is a list of possible extensions to these tools to improve the GitHub expe
 - A post-commit hook that will transform PR commit messages into draft change log contents.
 - A tool that will ensure TODOs which require consensus reference corresponding issue numbers in the repository.
 - A tool that takes issue or PR numbers and generates draft emails for the list when consensus is needed. In other words, a quick way to take discussion from GitHub to a WG list.
-- Tooling to archive mailing list discussions in a repo for posterity. (Not sure this is needed, given the "notify" tool.)
+- Tooling to archive mailing list discussions in a repo for posterity.
