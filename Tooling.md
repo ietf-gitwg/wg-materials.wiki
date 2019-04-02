@@ -4,7 +4,7 @@ There are several great tools to help make better use of GitHub:
 - [https://github.com/dontcallmedom/github-notify-ml](https://github.com/dontcallmedom/github-notify-ml) -- A set of scripts and GitHub hooks that can automate weekly mails of open/closed issues, etc.
 - [https://github.com/richsalz/ietf-gh-scripts](https://github.com/richsalz/ietf-gh-scripts) -- A set of scripts to automate most of the above, oriented for common workflow
 
-A related tool is [https://draftr-js.github.io/] which does realtime markdown to XML, Text, or HTML conversion.
+A related tool is [https://draftr-js.github.io/](https://draftr-js.github.io/) which does realtime markdown to XML, Text, or HTML conversion.
 
 Below is a list of possible extensions to these tools to improve the GitHub experience for WG participants:
 
